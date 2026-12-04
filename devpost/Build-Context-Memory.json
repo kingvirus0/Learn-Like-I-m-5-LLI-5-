@@ -1,0 +1,94 @@
+{
+  "project_identity": {
+    "name": "RustDuo - Duolingo for Code on Solana",
+    "description": "Collaborative Rust learning platform with Duolingo-style lessons, on-chain progress tracking, and SOL badges",
+    "version": "0.1.0",
+    "stack": "Rust + Solana + Next.js + ElevenLabs",
+    "repo_url": "https://github.com/your-username/rustduo-dev3pack",
+    "created_at": "2026-11-27T00:00:00Z",
+    "hackathon": "Dev3pack Global Hackathon 2026",
+    "sola_requirement": "meaningful Solana integration required for prize eligibility"
+  },
+  "sessions": [
+    {
+      "session_id": "session_001",
+      "timestamp": "2026-11-27T10:00:00Z",
+      "ai_agent": "OpenCode Nemotron (initial setup)",
+      "current_phase": "Day 1: Wallet Integration & Lesson 1",
+      "progress": {
+        "completed": ["Initialized BuildContextMemory for Dev3pack hackathon"],
+        "in_progress": ["Set up Rust project + solana-program dependencies"],
+        "blocked": []
+      },
+      "last_session_summary": "Project memory system initialized. Ready for hackathon build.",
+      "changes_made": [
+        "Created Build-Context-Memory.json with project identity",
+        "Created AI_Starter.md with hackathon-specific rules",
+        "Created PRD.md with Solana prize eligibility requirements",
+        "Created ARCHITECTURE.md with Rust+Solana+AI architecture",
+        "Created DEV_PLAN.md with 3-day build schedule"
+      ],
+      "file_module_map": [
+        {
+          "file": "Build-Context-Memory.json",
+          "purpose": "Stores append-only project state and session log",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "AI_Starter.md",
+          "purpose": "Defines mandatory behavior and workflow for AI agents",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "PRD.md",
+          "purpose": "Product requirements with Solana track eligibility",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "ARCHITECTURE.md",
+          "purpose": "System architecture for Rust+Solana+AI integration",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "DEV_PLAN.md",
+          "purpose": "3-day development plan with milestones"
+        }
+      ],
+      "decisions_log": [
+        {
+          "decision": "Use BuildContextMemory 2-file system for context persistence",
+          "reason": "Prevents losing hackathon progress across AI session resets and tool switches",
+          "alternatives_considered": "Single mutable status document, but loses history"
+        }
+      ],
+      "known_issues": [
+        {
+          "issue": "Rust learning curve during hackathon (bootcamp Oct 6-30 provides foundation)",
+          "severity": "low",
+          "status": "open"
+        },
+        {
+          "issue": "Solana program deployment to Devnet",
+          "severity": "medium",
+          "status": "open"
+        },
+        {
+          "issue": "ElevenLabs TTS integration and API key setup",
+          "severity": "medium",
+          "status": "open"
+        }
+      ],
+      "errors_encountered": [],
+      "next_steps": [
+        "Clone/copy BuildContextMemory pattern into hackathon project root",
+        "Fill in PRD.md, ARCHITECTURE.md, DEV_PLAN.md for real project",
+        "Fill in project_identity in Build-Context-Memory.json",
+        "At start of every AI session: paste exact prompt from README",
+        "After every meaningful change: append new session object (append-only)",
+        "Set up Solana Devnet faucet and Rust program deployment"
+      ],
+      "notes": "Starter framework ready. Hackathon: Dev3pack Global 2026, Nov 27-29. Project: RustDuo - Duolingo for Code on Solana."
+    }
+  ]
+}
+}

@@ -1,0 +1,98 @@
+{
+  "project_identity": {
+    "name": "Rust Roguelite - AI Agent Dungeon Crawler",
+    "description": "Procedurally generated 5-room dungeon crawler where AI agent explores, combats monsters, collects loot NFTs, and faces permadeath — all on Solana with ElevenLabs narration for Byte Arena live streaming",
+    "version": "0.1.0",
+    "stack": "Rust + Solana + Metaplex + ElevenLabs",
+    "repo_url": "https://github.com/your-username/rustroguelite-dev3pack",
+    "created_at": "2026-11-27T00:00:00Z",
+    "hackathon": "Dev3pack Global Hackathon 2026",
+    "byte_arena": "eligible — API routes + spec doc included",
+    "sola_requirement": "meaningful on-chain state (loot NFTs + room counters) required for prize eligibility"
+  },
+  "sessions": [
+    {
+      "session_id": "session_001",
+      "timestamp": "2026-11-27T10:00:00Z",
+      "ai_agent": "OpenCode Nemotron (initial setup)",
+      "current_phase": "Day 1: Wallet Integration & Dungeon Gen",
+      "progress": {
+        "completed": ["Initialized BuildContextMemory for Dev3pack roguelite hackathon"],
+        "in_progress": ["Set up Rust project + solana-program + metaplex dependencies"],
+        "blocked": []
+      },
+      "last_session_summary": "Project memory system initialized. Ready for hackathon build. Focus: 3-day build of Rust Roguelite with Solana on-chain state + Byte Arena API surface.",
+      "changes_made": [
+        "Created Build-Context-Memory.json with project identity",
+        "Created PRD.md with roguelite requirements + Solana/Byte dual eligibility",
+        "Created ARCHITECTURE.md with Rust+Solana+Metaplex+ElevenLabs architecture",
+        "Created DEV_PLAN.md with 3-day build schedule + milestones",
+        "Set up Solana Devnet faucet and project wallet"
+      ],
+      "file_module_map": [
+        {
+          "file": "Build-Context-Memory.json",
+          "purpose": "Stores append-only project state and session log",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "PRD.md",
+          "purpose": "Product requirements with Solana track + Byte Arena eligibility",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "ARCHITECTURE.md",
+          "purpose": "System architecture for Rust+Solana+Metaplex+ElevenLabs integration",
+          "last_modified": "2026-11-27T10:00:00Z"
+        },
+        {
+          "file": "DEV_PLAN.md",
+          "purpose": "3-day development plan with Byte integration milestones"
+        }
+      ],
+      "decisions_log": [
+        {
+          "decision": "Use BuildContextMemory 2-file system for context persistence across hackathon sessions",
+          "reason": "Prevents losing progress across AI session resets, tool switches, and 3-day build breaks",
+          "alternatives_considered": "Single mutable status document, but loses historical context and decision rationale"
+        }
+      ],
+      "known_issues": [
+        {
+          "issue": "Rust learning curve during hackathon (bootcamp Oct 6-30 provides foundation, but BPF compilation may be new)",
+          "severity": "medium",
+          "status": "open"
+        },
+        {
+          "issue": "Solana program deployment to Devnet with Metaplex token program",
+          "severity": "medium",
+          "status": "open"
+        },
+        {
+          "issue": "ElevenLabs TTS integration and API key setup for room narration",
+          "severity": "medium",
+          "status": "open"
+        },
+        {
+          "issue": "Loot NFT minting (common/uncommon/rare) via Metaplex token program on Devnet",
+          "severity": "high",
+          "status": "open"
+        }
+      ],
+      "errors_encountered": [],
+      "next_steps": [
+        "Clone/copy BuildContextMemory pattern into rustroguelite project root",
+        "Fill in PRD.md, ARCHITECTURE.md, DEV_PLAN.md for real project (DONE)",
+        "Fill in project_identity in Build-Context-Memory.json (DONE)",
+        "At start of every AI session: paste exact prompt from README",
+        "After every meaningful change: append new session object (append-only)",
+        "Set up Solana Devnet faucet, fund project wallet with 0.01 SOL for deployment",
+        "Build and deploy Rust BPF program to Devnet",
+        "Implement wallet connection (Phantom/extension UI)",
+        "Procedural generation: Room 1 type (monster/treasure/event)",
+        "Test: Wallet connects → Room 1 generates → 1st move processes → on-chain counter = 1"
+      ],
+      "notes": "Starter framework ready. Hackathon: Dev3pack Global 2026, Nov 27-29. Project: Rust Roguelite - AI Agent Dungeon Crawler on Solana with Byte Arena dual-submission eligibility. Solana program will track: rooms_cleared (u32), badges_earned (u32), current_hp (u32), current_room_index (u8), loot_drops_common/uncommon/rare (u8 each)."
+    }
+  ]
+}
