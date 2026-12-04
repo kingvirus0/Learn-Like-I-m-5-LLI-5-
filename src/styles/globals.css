@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom variables for themes */
+:root {
+  --background: #fbfaf7;
+  --foreground: #0f1b2d;
+}
+
+/* Base transitions */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
